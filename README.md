@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="simalga_logo.png" alt="Simalga Logo" width="200">
+  <img src="simalga_logo.png" alt="Simalga Logo" width="400">
 </p>
 
 # 👋 Hola, soy Antonio Pardal
