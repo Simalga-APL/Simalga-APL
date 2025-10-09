@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="simalga_LOGO.png" alt="Simalga Logo" width="200"/>
+</p>
+
 # 👋 Hola, soy Antonio Pardal
 
 🎯 **Project Engineer en Simalga**  
