@@ -13,8 +13,8 @@
 
 ### 🚀 Proyectos destacados
 - **App Schematics** – Generador automático de esquemas BMS desde Excel
-- **Servidor 3D** – Plataforma visual de supervisión en tiempo real para instalaciones técnicas
-- **Automatización de descargas en Niagara 4** – Script en Python para recopilar históricos periódicamente
+- **modulos Niagara 4** – Desarrollo de modulos para la reduccion de tiempos de ejcucion de ingenieria
+- **Automatización de procesos en Niagara 4** – programs en java
 
 ---
 
